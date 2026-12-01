@@ -1,12 +1,9 @@
 # switamariusz-engineerandAIresearch
 
 Security Leadership Portfolio
-Senior security, compliance, risk, and technology executive with 20 years of experience building and scaling security programs, compliance functions, operational excellence initiatives, and enterprise risk management frameworks.
+CEO/CSO amd Senior security, compliance, risk, and technology executive with 20 years of experience building and scaling security programs, compliance functions, operational excellence initiatives, and enterprise risk management frameworks.
 
 About
-
-Polish-American technology entrepreneur, executive leader, engineer, U.S. Navy veteran and independent researcher focused on artificial intelligence, superintelligence, human judgment and the evolving relationship between people and machines. His research and professional interests include AI strategy, governance, machine reasoning, cybersecurity, technological convergence, the future of human civilization. Over the past 20 years I have led security, compliance, operational excellence, and business transformation initiatives across regulated and high-growth environments.
-
 This GitHub contains selected reference architectures, automation platforms, governance frameworks, and AI-powered solutions inspired by challenges encountered throughout my career.
 
 All projects use synthetic data and are intended for demonstration, educational, and portfolio purposes.
