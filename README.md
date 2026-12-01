@@ -4,6 +4,7 @@ Security Leadership Portfolio
 CEO/CSO amd Senior security, compliance, risk, and technology executive with 20 years of experience building and scaling security programs, compliance functions, operational excellence initiatives, and enterprise risk management frameworks.
 
 About
+
 This GitHub contains selected reference architectures, automation platforms, governance frameworks, and AI-powered solutions inspired by challenges encountered throughout my career.
 
 All projects use synthetic data and are intended for demonstration, educational, and portfolio purposes.
