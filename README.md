@@ -37,6 +37,10 @@ Technology is only valuable when it enables trust, reduces risk, and accelerates
 
 ## Selected work
 
+### [supermind-oversight-lab](https://github.com/MariuszS-CEO/supermind-oversight-lab)
+
+Studying whether AI-assisted oversight provides genuinely independent verification, or mainly adds confidence to conclusions that may be wrong.
+
 ### [hybrid-rag-pipeline](https://github.com/switamariusz-engineerandAIresearch/hybrid-rag-pipeline)
 
 Hybrid RAG across embeddings, retrieval, and reranking. A before/after evaluation of the reranker measures the change in accuracy and latency.
