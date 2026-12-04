@@ -7,7 +7,7 @@ About
 
 This GitHub contains selected reference architectures, automation platforms, governance frameworks, and AI-powered solutions inspired by challenges encountered throughout my career.
 
-All projects use synthetic data and are intended for demonstration, educational, and portfolio purposes.
+All projects and data are intended for demonstration, educational, and portfolio purposes.
 
 Core Areas
 Security Leadership
@@ -40,6 +40,10 @@ Technology is only valuable when it enables trust, reduces risk, and accelerates
 ### [supermind-oversight-lab](https://github.com/MariuszS-CEO/supermind-oversight-lab)
 
 Studying whether AI-assisted oversight provides genuinely independent verification, or mainly adds confidence to conclusions that may be wrong.
+
+### https://github.com/MariuszS-CEO/BoardGuard-AI
+
+BoardGuard AI turns security, compliance, risk, incident and operational metrics into board decks, executive summaries, audit status reports, due-diligence packs and investor updates as PowerPoint and PDF, and gives directors a Board Assistant that answers in plain English with a citation for every fact.
 
 ### [hybrid-rag-pipeline](https://github.com/switamariusz-engineerandAIresearch/hybrid-rag-pipeline)
 
