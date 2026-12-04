@@ -1,7 +1,7 @@
 # switamariusz-engineerandAIresearch
 
 Security Leadership Portfolio
-CEO/CSO amd Senior security, compliance, risk, and technology executive with 20 years of experience building and scaling security programs, compliance functions, operational excellence initiatives, and enterprise risk management frameworks. As I transition toward executive leadership opportunities within a larger organization, I'm making selected independent projects publicly available to demonstrate my technical capabilities alongside my executive experience.
+FOUNDER | BUILDER | OPERATOR | TRUST & SAFETY LEADER amd Senior security, compliance, risk, and technology executive with 20 years of experience building and scaling security programs, compliance functions, operational excellence initiatives, and enterprise risk management frameworks. As I transition toward executive leadership opportunities within a larger organization, I'm making selected independent projects publicly available to demonstrate my technical capabilities alongside my executive experience.
 
 About
 
